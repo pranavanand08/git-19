@@ -1,0 +1,151 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.navbarcard{
+    background-color: #555;
+    padding: 10px;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    display: flex;
+    justify-content: space-between;
+}
+.navbardesign{
+    display: flex;
+    gap: 10px;
+    
+}
+.navdesign{
+    text-decoration: none;
+    color: white;
+}
+.navbardesign:hover{
+    background-color: red;
+}
+.titlecard{
+    background-color: gold;
+    padding: 7px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+.titledesign{
+    background-color:azure;
+    padding: 5px;
+}
+
+.bannercard{
+    background-color: rgb(24, 19, 102);
+    padding: 10px;
+    margin-top: 30px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 600px;
+}
+
+.imagebannerdesign img{
+    height: 400px;
+    width: 300px;
+}
+.crewdetails{
+    background-color: bisque;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    padding: 10px;
+    margin-top: 10px;
+}
+.crewtitle{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+}
+.crewtitle img{
+    height: 350px;
+
+}
+
+.box{
+    background: #000;
+    color: white;
+    padding: 20px;
+    width: 500px;
+    height: 150px;
+}
+
+.ticketmain {
+  background: #111;
+  padding: 30px 20px;
+  margin-top: 20px;
+
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); /* AUTO COLUMN CARDS */
+  gap: 25px; 
+}
+
+/* Card Wrapper */
+.ticket_details {
+  background-color: #fff;
+  padding: 18px;
+  border-radius: 14px;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.15);
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.ticket_details:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 25px rgba(0,0,0,0.25);
+}
+
+/* Image Container */
+.ticketimage {
+  display: flex;
+  justify-content: center;
+}
+
+/* Image Style */
+.ticketimage img {
+  width: 100%;
+  border-radius: 10px;
+  object-fit: cover;
+}
+
+/* Text Content */
+.ticket_booking {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.ticket_booking h1 {
+  font-size: 22px;
+  font-weight: 700;
+  color: #333;
+}
+
+.ticket_booking p {
+  font-size: 15px;
+  color: #555;
+}
+
+/* Button Design */
+.ticket_booking button {
+  padding: 10px 15px;
+  background: #0d6efd;
+  border: none;
+  color: white;
+  font-size: 16px;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background 0.25s ease;
+}
+
+.ticket_booking button:hover {
+  background: #084dbf;
+}
+
